@@ -908,7 +908,7 @@ body.header-fixed {
 
 /* ─── CTA Section ─── */
 .cta {
-  background-image: url('/images/CTA-bg.png');
+  background-image: url('../images/CTA-bg.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
